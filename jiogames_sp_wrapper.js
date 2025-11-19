@@ -276,8 +276,9 @@ window.onUserPropertiesResponse = function(message)
     element.style.position = 'absolute';
     element.style.width = 'fit-content';
     element.style.height = 'fit-content';
-    element.style.left = 'center';
+    element.style.left = "50%";
     element.style.bottom = '0%';
+    element.style.transform = 'translateX(-50%)';
     element.style.backgroundPosition = 'center center';
     element.style.backgroundRepeat = 'no-repeat';
     
@@ -290,6 +291,17 @@ window.onUserPropertiesResponse = function(message)
         callback_Banner();
         banner_Configuration(obj);
     };
+
+    try {
+        showBanner();
+    } catch (e) {
+        console.warn("JioGames: showBanner call failed to load:", e);
+        setTimeout(() => {
+            try {
+                showBanner();
+            } catch (e) {}
+        }, 500);
+    }
 
     script.onerror = () => {
         console.log('Error occurred while loading script');
