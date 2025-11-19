@@ -281,6 +281,7 @@ window.onUserPropertiesResponse = function(message)
     element.style.transform = 'translateX(-50%)';
     element.style.backgroundPosition = 'center center';
     element.style.backgroundRepeat = 'no-repeat';
+	element.style.zIndex = "9999";
     
     document.body.appendChild(element);
     
