@@ -1,0 +1,58 @@
+{
+  "version": "2.0.0",
+  "version_code": 2,
+  "name": "Road Racer",
+  "package_name": "com.kaifoundry.roadracerSP",
+  "description": "Race through busy traffic and dodge obstacles to cover the maximum distance without crashing!",
+  "launch_path": "/index.html",
+  "icons": {
+    "128": "/opponent.png",
+    "56": "/opponent.png",
+    "112": "/opponent.png"
+  },
+  "developer": {
+	  "name": "Kaifoundry Game Studios",
+	  "url": "https://kaifoundry.com/"
+	},
+	"default_locale": "en",
+	"fullscreen": true,
+	"orientation": "portrait",
+	"type": "web",
+	"permissions": {
+	  "systemXHR": {
+		"description": "Required to make API calls."
+	  },
+	  "device-storage:sdcard": {
+		"access": "readwrite",
+		"description": "Allows saving and loading game data from SD card."
+	  },
+	  "browser": {
+		"description": "Needed to open external web pages inside the app."
+	  },
+	  "serviceworker": {
+		"description": "Enables background push and offline features."
+	  },
+	  "desktop-notification": {
+		"description": "Allows displaying in-game notifications."
+	  },
+	  "audio-capture": {
+		"description": "Allows capturing audio using getUserMedia()."
+	  },
+	  "push": {
+		"description": "Required for push notifications."
+	  },
+	  "datacall": {
+		"description": "Used to check internet connectivity."
+	  },
+	  "cross-domain-content": [
+		"https://kaifoundry.com/",
+		"https://api.kaifoundry.com/"
+	  ]
+	},
+	"locales": {
+	  "en": {
+		"name": "Road Racer",
+		"description": "Race through busy traffic and dodge obstacles to cover the maximum distance without crashing!"
+	  }
+	}
+}
